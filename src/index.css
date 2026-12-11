@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDFBF7;
+  --color-cream-soft: #FAF5EE;
+  --color-cream-warm: #F5ECE0;
+  --color-espresso: #4A3E35;
+  --color-cocoa: #857568;
+  --color-cocoa-light: #A9988A;
+  --color-peach: #E8B4A2;
+  --color-peach-deep: #D99680;
+  --color-peach-soft: #F4DDD2;
+  --color-peach-tint: #FBF1EC;
+  --color-sage: #84A98C;
+  --color-sage-deep: #5E8768;
+  --color-sage-soft: #E9F3EC;
+  --color-coral: #D97D7D;
+  --color-coral-deep: #B85A5A;
+  --color-coral-soft: #FCECEC;
+  --color-border-warm: #EFE6DA;
+
+  --font-display: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --shadow-card: 0 8px 28px -8px rgba(74, 62, 53, 0.06), 0 2px 8px -2px rgba(74, 62, 53, 0.03);
+  --shadow-soft: 0 4px 16px -4px rgba(74, 62, 53, 0.06);
+  --shadow-float: 0 12px 32px -8px rgba(74, 62, 53, 0.14);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FDFBF7;
+    color: #4A3E35;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.katex {
+  font-size: 1.03em;
+}
+.katex-display {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
