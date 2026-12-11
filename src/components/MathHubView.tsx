@@ -48,7 +48,7 @@ export const MathHubView: React.FC<MathHubViewProps> = ({
           <Sparkles className="size-4" />
         </div>
         <p className="text-xs leading-relaxed text-espresso/90">
-          Выбирай любой вариант — сначала откроется шпаргалка{' '}
+          Выбирай любой вариант, Лёля — сначала откроется шпаргалка{' '}
           <span className="font-bold">«Как решать этот вариант»</span> со всеми
           10 задачами и скрытыми ответами, а затем можно сразу перейти к тесту.
         </p>

@@ -45,13 +45,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div>
           <div className="inline-flex items-center gap-1.5 rounded-full bg-peach-tint px-3 py-1 text-xs font-semibold text-peach-deep">
             <Sparkles className="size-3.5" />
-            <span>Тёплая подготовка к ЕНТ</span>
+            <span>Тёплая подготовка к ЕНТ • Для Лёли</span>
           </div>
           <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight text-espresso sm:text-3xl">
-            Привет! Занимайся в своём ритме
+            Привет, Лёля! Занимайся в своём ритме
           </h1>
           <p className="mt-1 text-sm text-cocoa">
-            9 полных вариантов • 270 заданий с ключами и разборами
+            9 полных вариантов • 270 заданий с ключами и разборами специально для тебя
           </p>
         </div>
 
